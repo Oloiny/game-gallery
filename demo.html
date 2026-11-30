@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#141619">
+    <title>游戏详情 · 游戏试玩馆</title>
+    <link rel="stylesheet" href="site.css">
+    <script src="site.js" defer></script>
+  </head>
+  <body data-page="detail">
+    <main class="shell detail-page">
+      <a class="back" href="./"><span aria-hidden="true">←</span> 返回游戏目录</a>
+      <p class="notice" id="demo-status" role="status" hidden></p>
+      <article class="detail" id="demo" hidden>
+        <div class="cover" id="demo-cover"></div>
+        <div class="detail-content">
+          <p class="game-type" id="demo-type"></p>
+          <h1 id="demo-title"></h1>
+          <p class="description" id="demo-description" hidden></p>
+          <div class="actions" id="demo-actions">
+            <button class="button primary" id="play-button" type="button" hidden>开始试玩</button>
+            <a class="button" id="open-build" target="_blank" rel="noopener" hidden>在新标签页打开</a>
+            <a class="button primary" id="demo-link" hidden></a>
+          </div>
+          <p class="availability" id="demo-availability" hidden>试玩或下载暂未开放。</p>
+        </div>
+      </article>
+
+      <section class="player" id="player" aria-label="游戏试玩窗口" hidden>
+        <div class="player-bar">
+          <button class="button" id="fullscreen-button" type="button" hidden>全屏</button>
+          <button class="button" id="close-button" type="button">结束试玩</button>
+        </div>
+        <div class="frame-container" id="frame-container"></div>
+      </section>
+      <noscript><p class="notice">启用 JavaScript 后可查看游戏详情。</p></noscript>
+    </main>
+  </body>
+</html>
