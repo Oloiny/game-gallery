@@ -52,5 +52,14 @@
     "mode": "web",
     "entry": "builds/one-tile/index.html",
     "orientation": "portrait"
+  },
+  {
+    "id": "huangdu",
+    "title": "篁渡",
+    "type": "3D 动作 RPG",
+    "cover": "covers/huangdu.jpg",
+    "description": "巡水人汀照回到雨后的竹林渡口，与守渡的缄潮鹤交手。\nWASD 移动，F 应战，鼠标左键攻击，空格闪避。右键拖动转镜，E 施放掠水，潮息蓄满后按 Q。\n步行动捕来自 CMU Graphics Lab Motion Capture Database。",
+    "mode": "web",
+    "entry": "builds/huangdu/index.html"
   }
 ]
