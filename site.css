@@ -165,12 +165,21 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
 .frame-container { background: var(--panel); }
 .frame-container iframe { display: block; width: 100%; aspect-ratio: 16 / 9; border: 0; }
 
+.player.portrait-player {
+  width: min(100%, 27rem);
+  width: min(100%, 27rem, 45svh);
+  margin-inline: auto;
+}
+
+.player.portrait-player iframe { aspect-ratio: 9 / 16; }
+
 .player.is-expanded, .player:fullscreen {
   position: fixed;
   z-index: 2;
   inset: 0;
   display: grid;
   grid-template-rows: auto minmax(0, 1fr);
+  width: auto;
   margin: 0;
   border: 0;
   border-radius: 0;

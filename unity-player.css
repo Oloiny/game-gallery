@@ -15,6 +15,11 @@ html, body {
   transform: none;
 }
 
+body.unity-portrait #unity-container {
+  width: min(100%, 56.25vh);
+  margin-inline: auto;
+}
+
 #unity-canvas {
   display: block;
   width: 100% !important;

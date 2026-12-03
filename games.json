@@ -33,5 +33,24 @@
     "description": "三国题材的 3D MOBA 试玩。选择英雄进入战场，推进兵线并参与交锋。",
     "mode": "web",
     "entry": "builds/changban/index.html"
+  },
+  {
+    "id": "ink-routes",
+    "title": "墨路 · Ink Routes",
+    "type": "2D 本地双人对战",
+    "cover": "covers/ink-routes.jpg",
+    "description": "双人在同一键盘上争夺涂墨面积，沿己方墨迹滑行并利用工事抢占路线。\nEnter 开始。P1 用 WASD、空格、F / G / R，P2 用方向键、右 Shift、J / K / L。",
+    "mode": "web",
+    "entry": "builds/ink-routes/index.html"
+  },
+  {
+    "id": "one-tile",
+    "title": "只改一格",
+    "type": "3D 实时策略",
+    "cover": "covers/one-tile.jpg",
+    "description": "在竖屏战场上翻地、架桥和布置工事，改变自动行军部队的路线。\n首次进入训练营。也可点「选关」，再点「自由对战」。",
+    "mode": "web",
+    "entry": "builds/one-tile/index.html",
+    "orientation": "portrait"
   }
 ]

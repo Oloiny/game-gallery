@@ -74,6 +74,7 @@ function setupPlayer(game, url) {
   playButton.hidden = false;
   openBuild.href = url.href;
   openBuild.hidden = false;
+  player.classList.toggle("portrait-player", game.orientation === "portrait");
   fullscreenButton.hidden = false;
 
   function updateFullscreenLabel() {
