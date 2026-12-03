@@ -1,5 +1,31 @@
 [
   {
+    "id": "mothbell",
+    "title": "蛾钟 · Mothbell",
+    "type": "2D 横版动作",
+    "cover": "covers/mothbell.jpg",
+    "description": "六关横版动作冒险。用跳跃、冲刺和回丝针穿过温室、水道与钟楼。\nA / D 移动，空格跳跃，J 挥针，K 回丝针。",
+    "mode": "web",
+    "entry": "builds/mothbell/index.html"
+  },
+  {
+    "id": "bamboo-boss",
+    "title": "竹影绯夜",
+    "type": "3D 动作 RPG",
+    "description": "在竹林中挑战首领，用轻重击、剑技和闪避应对攻击。\nWASD 移动，鼠标控制视角，左键攻击，Shift 闪避。",
+    "mode": "web",
+    "entry": "builds/bamboo-boss/index.html"
+  },
+  {
+    "id": "wukong-arena",
+    "title": "云岭之巅",
+    "type": "3D MOBA",
+    "cover": "covers/wukong-arena.jpg",
+    "description": "选用孙悟空等英雄，体验 3D 竞技场对战。\n按 1–5 选英雄。WASD 移动，J 或空格普攻，Q / E / R 释放技能。",
+    "mode": "web",
+    "entry": "builds/wukong-arena/index.html"
+  },
+  {
     "id": "changban",
     "title": "长坂渡",
     "type": "3D MOBA",
