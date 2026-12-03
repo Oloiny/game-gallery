@@ -1,1 +1,11 @@
-[]
+[
+  {
+    "id": "changban",
+    "title": "长坂渡",
+    "type": "3D MOBA",
+    "cover": "covers/changban.jpg",
+    "description": "三国题材的 3D MOBA 试玩。选择英雄进入战场，推进兵线并参与交锋。",
+    "mode": "web",
+    "entry": "builds/changban/index.html"
+  }
+]
