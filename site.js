@@ -131,7 +131,7 @@ function renderDetail(games) {
     return;
   }
 
-  document.title = `${game.title} · 游戏试玩馆`;
+  document.title = `${game.title} · Andy的游戏实验室`;
   document.getElementById("demo-type").textContent = game.type;
   document.getElementById("demo-title").textContent = game.title;
   setCover(document.getElementById("demo-cover"), game);
