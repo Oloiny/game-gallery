@@ -37,12 +37,21 @@
   },
   {
     "id": "ink-routes",
-    "title": "墨路 · Ink Routes",
+    "title": "墨路 · 江南版",
     "type": "2D 本地双人对战",
     "cover": "covers/ink-routes.jpg",
-    "description": "双人在同一键盘上争夺涂墨面积，沿己方墨迹滑行并利用工事抢占路线。\nEnter 开始。P1 用 WASD、空格、F / G / R，P2 用方向键、右 Shift、J / K / L。",
+    "description": "在水墨江南的水闸间，同键盘双人争夺涂墨面积，沿己方墨迹滑行并利用工事抢占路线。\nEnter 开始。P1 用 WASD、空格、F / G / R，P2 用方向键、右 Shift、J / K / L。",
     "mode": "web",
     "entry": "builds/ink-routes/index.html"
+  },
+  {
+    "id": "ink-routes-anime",
+    "title": "墨路 · 动漫版",
+    "type": "2D 本地双人对战",
+    "cover": "covers/ink-routes-anime.jpg",
+    "description": "在色彩鲜明的动漫场景里，同键盘双人争夺涂墨面积，沿己方墨迹滑行并利用工事抢占路线。\nEnter 开始。P1 用 WASD、空格、F / G / R，P2 用方向键、右 Shift、J / K / L。",
+    "mode": "web",
+    "entry": "builds/ink-routes-anime/index.html"
   },
   {
     "id": "one-tile",
